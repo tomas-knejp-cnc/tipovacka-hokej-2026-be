@@ -1,0 +1,4 @@
+.DS_Store
+
+api.prod.env
+strapi.prod.env
